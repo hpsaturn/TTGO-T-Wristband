@@ -24,7 +24,7 @@ void handleUi()
 {
   if (millis() - time_out > max_time_out && !handlingAction)
   {
-    handleSleep(false);
+    if(!isCharging())handleSleep(false);
   }
   else
   {
